@@ -1,0 +1,25 @@
+{
+  "name": "aws-sns-otp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aditya-kumar121001/aws-sns-otp.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Aditya-kumar121001/aws-sns-otp/issues"
+  },
+  "homepage": "https://github.com/Aditya-kumar121001/aws-sns-otp#readme",
+  "dependencies": {
+    "@aws-sdk/client-sns": "^3.1067.0",
+    "dotenv": "^17.4.2"
+  }
+}
